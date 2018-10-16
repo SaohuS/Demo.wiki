@@ -1,15 +1,15 @@
 Welcome to the Demo wiki!
-1. Linux
-2. Apache
-3. Git
-4. SVN
-5. Jenkins
-6. Jira
-7. SonaQube
-8. Zibbix
-9. Nginx(www.baidu.com)
-[AndroidPackge](www.baidu.com)
-[Maven](www.baidu.com)
-[ANT](www.baidu.com)
-[NPM](www.baidu.com)
+1. [Linux](www.baidu.com)
+2. [Apache](www.baidu.com)
+3. [Git](www.baidu.com)
+4. [SVN](www.baidu.com)
+5. [Jenkins](www.baidu.com)
+6. [Jira](www.baidu.com)
+7. [SonaQube](www.baidu.com)
+8. [Zibbix](www.baidu.com)
+9. [Nginx](www.baidu.com)
+10. [AndroidPackge](www.baidu.com)
+11. [Maven](www.baidu.com)
+12. [ANT](www.baidu.com)
+13. [NPM](www.baidu.com)
 ***
