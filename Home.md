@@ -7,6 +7,9 @@ Welcome to the Demo wiki!
 6. Jira
 7. SonaQube
 8. Zibbix
-9. Nginx
-
+9. Nginx(www.baidu.com)
+[AndroidPackge](www.baidu.com)
+[Maven](www.baidu.com)
+[ANT](www.baidu.com)
+[NPM](www.baidu.com)
 ***
